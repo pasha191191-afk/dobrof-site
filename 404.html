@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Страница не найдена | DOBROF</title>
+  <script>
+    const redirects = new Map([
+  [
+    "/index.php",
+    "https://dobrof.com/"
+  ],
+  [
+    "/contacts/",
+    "https://dobrof.com/#contacts"
+  ],
+  [
+    "/contacts/index.php",
+    "https://dobrof.com/#contacts"
+  ],
+  [
+    "/company/",
+    "https://dobrof.com/#about"
+  ],
+  [
+    "/company/index.php",
+    "https://dobrof.com/#about"
+  ],
+  [
+    "/info/requisites/",
+    "https://dobrof.com/documents.html"
+  ],
+  [
+    "/info/requisites/index.php",
+    "https://dobrof.com/documents.html"
+  ],
+  [
+    "/info/requisites/index.php/",
+    "https://dobrof.com/documents.html"
+  ],
+  [
+    "/include/licenses_detail.php",
+    "https://dobrof.com/privacy.html"
+  ],
+  [
+    "/Oferta.pdf",
+    "https://dobrof.com/documents/Oferta.pdf"
+  ],
+  [
+    "/politika_kachecsta.pdf",
+    "https://dobrof.com/documents/politika_kachecsta.pdf"
+  ],
+  [
+    "/sert.pdf",
+    "https://dobrof.com/documents/sert.pdf"
+  ]
+]);
+    const destination = redirects.get(window.location.pathname);
+    if (destination) window.location.replace(destination);
+  </script>
+</head>
+<body>
+  <main>
+    <h1>Страница не найдена</h1>
+    <p><a href="/">Перейти на главную</a></p>
+  </main>
+</body>
+</html>
